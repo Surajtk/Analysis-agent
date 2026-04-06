@@ -1,0 +1,4 @@
+[theme]
+# Only set the accent color. Background/text colors are handled entirely
+# by CSS injection so both dark and light themes work at runtime.
+primaryColor = "#E10600"

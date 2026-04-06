@@ -1,0 +1,10 @@
+# Analysis agent — runtime dependencies (minimal)
+# Python 3.10+ recommended
+
+streamlit>=1.30
+pandas>=2.0
+openai>=1.0
+python-dotenv>=1.0
+duckdb>=1.0
+plotly>=5.18
+openpyxl>=3.1
